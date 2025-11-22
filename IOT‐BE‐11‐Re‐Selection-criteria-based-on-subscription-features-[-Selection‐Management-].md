@@ -199,24 +199,3 @@ NEW De-Selected SIMs
 
 Managed = "N"
 
-# **End-to-End Flow Summary**
-
-
-Frontend → Submit Selection Request
-     |
-     V
-Backend → Validates Tier Rules
-     |
-     +-- inside deselection window ?
-     |       |
-     |       +-- update reselection_allowed flag
-     |
-     V
-Update Subscription Fields
-     |
-     V
-Update SIM Profiles (IOT_PROFILE)
-     |
-     V
-Return Success Response
-
