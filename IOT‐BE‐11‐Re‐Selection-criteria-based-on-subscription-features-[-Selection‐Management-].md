@@ -157,7 +157,7 @@ Formula:
 newMangedSims = curruntSelectedSimsNumber + addonsManagedSimsNumber + newReselectedSimsRequest - deletedSimsRequest;
 
 
-### ❌ If EffectiveCount > Maximum Allowed SIMs → ERROR
+### ❌ If Managed sims > Maximum Allowed SIMs + Maximum allowed addons sims → ERROR
 
 Return:
 
