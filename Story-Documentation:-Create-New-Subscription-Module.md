@@ -126,7 +126,8 @@ provisioning cart workflow → Controller → Service → Mapper -> Service -> R
 
 The provisioning sends a POST request with SubscriptionDto JSON.
 
-### Controller receives the request and forwards the DTO to the service.
+### Controller 
+receives the request and forwards the DTO to the service.
 
 ### Service:
 
@@ -136,9 +137,11 @@ assigns other required fields
 
 saves data via the repository
 
-### Repository inserts the new subscription into the DB.
+### Repository
+ inserts the new subscription into the DB.
 
-### Controller returns a success response.
+### Controller 
+returns a success response.
 
 
 
